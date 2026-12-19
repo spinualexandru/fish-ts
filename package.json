@@ -1,6 +1,6 @@
 {
   "name": "fish-ts",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A small TypeScript-to-fish-shell transpiler.",
   "keywords": [
     "fish",
